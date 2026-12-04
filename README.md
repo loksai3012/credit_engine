@@ -21,7 +21,9 @@ and offers two independent interface designs over one API.
   policy-validation partitions, plus a shared applicant-ID split manifest.
 - FastAPI scoring, readiness, model metadata, simple policy simulation, and
   append-only local SQLite decision history.
-- Shared workflows behind two independent design systems and Vite modes.
+- Two distinct frontends over the same scoring API: a classic underwriting
+  decision desk and an innovative risk-analytics cockpit, with shared scoring
+  contracts but separate dashboard experiences.
 - A clearly labelled deterministic synthetic demo, never a fallback in real
   mode.
 
@@ -40,9 +42,10 @@ synthetic demo models. The launcher starts or reuses the shared API.
 bash scripts/run-innovative.sh
 ```
 
-Default URL: `http://127.0.0.1:5173`. The dashboard includes an interactive
-WebGL risk surface of persisted assessment records; it has an accessible
-non-WebGL fallback.
+Default URL: `http://127.0.0.1:5173`. The analytics cockpit includes an
+interactive WebGL risk surface, saved-score distribution bands, and a
+recommendation mix derived only from recent persisted decisions. It has an
+accessible non-WebGL fallback.
 
 ### B. Classic / Professional UI
 
@@ -50,8 +53,14 @@ non-WebGL fallback.
 bash scripts/run-classic.sh
 ```
 
-Default URL: `http://127.0.0.1:5174`. This is a separate editorial-style
-application layout. Both designs call the same API on port 8000.
+Default URL: `http://127.0.0.1:5174`. This is an operational underwriting
+layout with an assessment call-to-action, recent decision register, and
+decision-ledger summaries. Both designs call the same API on port 8000.
+
+Both experiences show the configured model policy threshold and the
+assumption-based expected-loss calculation after scoring. Dashboard summaries
+are descriptive of at most the 20 most recent saved records; they are not
+portfolio performance, realized losses, or a representative population.
 
 ### Run both simultaneously
 

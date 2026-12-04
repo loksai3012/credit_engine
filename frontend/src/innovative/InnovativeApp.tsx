@@ -14,7 +14,15 @@ const modules: [ModuleKey, string][] = [
 export function InnovativeApp() {
   const [active, setActive] = useState<ModuleKey>("observatory");
   const [decisions, setDecisions] = useState<Decision[]>([]);
-  useEffect(() => { api.decisions().then((data) => setDecisions(data.decisions)).catch(() => setDecisions([])); }, [active]);
+  const [systemStatus, setSystemStatus] = useState("CHECKING API");
+  useEffect(() => {
+    Promise.allSettled([api.ready(), api.decisions()])
+      .then(([ready, ledger]) => {
+        if (ledger.status === "fulfilled") setDecisions(ledger.value.decisions);
+        if (ready.status === "fulfilled") setSystemStatus(`API READY / ${ready.value.data_mode.toUpperCase()}`);
+        else setSystemStatus(ledger.status === "fulfilled" ? "API LIVE / MODEL NOT READY" : "API UNAVAILABLE");
+      });
+  }, []);
   return (
     <div className="innovative-shell">
       <aside className="innovative-rail">
@@ -26,7 +34,7 @@ export function InnovativeApp() {
         <p className="rail-footer">TARGET EVENT<br />NOT REGULATORY PD</p>
       </aside>
       <div className="innovative-main">
-        <header className="innovative-topbar"><span>FINANCIAL INTELLIGENCE SYSTEM</span><span className="live-dot">LOCAL / DEMO-READY</span></header>
+        <header className="innovative-topbar"><span>FINANCIAL INTELLIGENCE SYSTEM</span><span className="live-dot">{systemStatus}</span></header>
         {active === "observatory" && (
           <section className="scene-feature">
             <div className="scene-copy"><p className="eyebrow">DECISION FIELD / SAVED RECORDS</p><h2>Navigate<br />the risk surface.</h2><p>Each plotted point is a persisted assessment. No points are fabricated when the decision ledger is empty.</p><small>X: event probability · Y: illustrative expected loss · Z: record sequence</small></div>
@@ -35,7 +43,7 @@ export function InnovativeApp() {
             </Suspense>
           </section>
         )}
-        <ModuleView active={active} />
+        <ModuleView active={active} experience="innovative" onNavigate={setActive} />
       </div>
     </div>
   );

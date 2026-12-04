@@ -2,40 +2,85 @@ import { useEffect, useState } from "react";
 import { api, type Decision, type ModelInfo, type ModuleKey } from "./api";
 import { ApplicantStudio } from "./ApplicantStudio";
 
-const titles: Record<ModuleKey, string> = {
-  observatory: "Risk observatory",
-  applicant: "Applicant intelligence studio",
-  models: "Model intelligence lab",
-  policy: "Decision policy laboratory",
-  explain: "Explainability studio",
-  portfolio: "Portfolio explorer",
-  governance: "Governance & monitoring",
-  methodology: "Data provenance & methodology",
+type Experience = "classic" | "innovative";
+
+const titles: Record<Experience, Record<ModuleKey, string>> = {
+  classic: {
+    observatory: "Credit decision desk",
+    applicant: "Applicant assessment",
+    models: "Model inventory",
+    policy: "Decision policy simulator",
+    explain: "Model factors",
+    portfolio: "Decision register",
+    governance: "Controls & governance",
+    methodology: "Data & methodology",
+  },
+  innovative: {
+    observatory: "Risk intelligence observatory",
+    applicant: "Applicant signal lab",
+    models: "Model intelligence lab",
+    policy: "Policy stress laboratory",
+    explain: "Coefficient inspection",
+    portfolio: "Decision telemetry",
+    governance: "Monitoring boundaries",
+    methodology: "Data provenance",
+  },
 };
 
-export function ModuleView({ active }: { active: ModuleKey }) {
+const defaultPolicyInputs = { probabilities: "0.12, 0.38, 0.76", approve: "0.25", reject: "0.65" };
+
+function summarize(decisions: Decision[]) {
+  const recommendations = decisions.reduce<Record<string, number>>((counts, decision) => {
+    const key = decision.recommendation.toLowerCase();
+    counts[key] = (counts[key] ?? 0) + 1;
+    return counts;
+  }, {});
+  const bands = [0, 0, 0, 0, 0];
+  for (const decision of decisions) {
+    const band = Math.min(Math.floor(decision.prediction * bands.length), bands.length - 1);
+    bands[band] += 1;
+  }
+  return {
+    recommendations,
+    bands,
+    averageProbability: decisions.length
+      ? decisions.reduce((total, item) => total + item.prediction, 0) / decisions.length
+      : 0,
+    expectedLossTotal: decisions.reduce((total, item) => total + item.expected_loss, 0),
+  };
+}
+
+export function ModuleView({
+  active,
+  experience = "classic",
+  onNavigate,
+}: {
+  active: ModuleKey;
+  experience?: Experience;
+  onNavigate?: (module: ModuleKey) => void;
+}) {
   const [models, setModels] = useState<ModelInfo[]>([]);
   const [decisions, setDecisions] = useState<Decision[]>([]);
   const [mode, setMode] = useState("loading");
   const [status, setStatus] = useState("");
   const [explain, setExplain] = useState<{ method: string; warning: string; features: { feature: string; absolute_coefficient: number }[] } | null>(null);
-  const [policyInputs, setPolicyInputs] = useState({ probabilities: "0.12, 0.38, 0.76", approve: "0.25", reject: "0.65" });
+  const [policyInputs, setPolicyInputs] = useState(defaultPolicyInputs);
   const [policyResult, setPolicyResult] = useState<Record<string, number> | null>(null);
 
   useEffect(() => {
     let alive = true;
-    Promise.all([api.models(), api.decisions(), api.ready()])
-      .then(([modelData, decisionData, readyData]) => {
+    Promise.all([api.models(), api.decisions()])
+      .then(([modelData, decisionData]) => {
         if (!alive) return;
         setModels(modelData.models);
         setDecisions(decisionData.decisions);
-        setMode(readyData.data_mode);
+        setMode(modelData.data_mode);
       })
       .catch((error: unknown) => {
         if (alive) setStatus(error instanceof Error ? error.message : "Could not load API data.");
       });
     return () => { alive = false; };
-  }, [active]);
+  }, []);
 
   useEffect(() => {
     if (active !== "explain") return;
@@ -46,12 +91,25 @@ export function ModuleView({ active }: { active: ModuleKey }) {
 
   async function runPolicy() {
     setStatus("");
+    const values = policyInputs.probabilities.split(",").map((value) => value.trim());
+    const probabilities = values.map(Number);
+    const approvalThreshold = Number(policyInputs.approve);
+    const rejectionThreshold = Number(policyInputs.reject);
+    if (!values.length || values.some((value) => !value) || probabilities.some((value) => !Number.isFinite(value) || value < 0 || value > 1)) {
+      setStatus("Enter comma-separated event probabilities between 0 and 1.");
+      return;
+    }
+    if (!Number.isFinite(approvalThreshold) || !Number.isFinite(rejectionThreshold)
+      || approvalThreshold < 0 || approvalThreshold > 1 || rejectionThreshold < 0
+      || rejectionThreshold > 1 || approvalThreshold > rejectionThreshold) {
+      setStatus("Thresholds must satisfy 0 ≤ auto-approval ≤ rejection ≤ 1.");
+      return;
+    }
     try {
-      const probabilities = policyInputs.probabilities.split(",").map((value) => Number(value.trim()));
       const result = await api.policy({
         probabilities,
-        approval_threshold: Number(policyInputs.approve),
-        rejection_threshold: Number(policyInputs.reject),
+        approval_threshold: approvalThreshold,
+        rejection_threshold: rejectionThreshold,
       });
       setPolicyResult(result);
     } catch (error) {
@@ -59,26 +117,72 @@ export function ModuleView({ active }: { active: ModuleKey }) {
     }
   }
 
+  const insight = summarize(decisions);
+  const heading = titles[experience][active];
+
   return (
     <main className="module-content">
       <header className="page-heading">
-        <p className="eyebrow">AUREL / {active.replace("-", " ")}</p>
-        <h1>{titles[active]}</h1>
+        <p className="eyebrow">{experience === "classic" ? "AUREL / CREDIT RISK" : "AUREL / RISK SYSTEMS"} · {active.replace("-", " ")}</p>
+        <h1>{heading}</h1>
       </header>
       {status && <p role="alert" className="error">{status}</p>}
-      {active === "applicant" && <ApplicantStudio />}
+      {active === "applicant" && <ApplicantStudio experience={experience} />}
       {active === "observatory" && (
-        <div className="module-grid">
-          <article className="panel hero-panel">
-            <p className="eyebrow">SYSTEM STATUS</p><h2>{models.length ? `${models.length} model bundle${models.length === 1 ? "" : "s"} ready` : "Models not ready"}</h2>
-            <p>Mode: <strong>{mode}</strong></p>
-            {mode === "demo" && <strong className="demo-banner">SYNTHETIC DEMO DATA</strong>}
-            <p>Home Credit TARGET is treated as an event label; its observation horizon is not verified.</p>
-          </article>
-          <article className="panel"><p className="eyebrow">DECISION HISTORY</p><strong className="large-number">{decisions.length}</strong><p>Saved individual assessments</p></article>
-          <article className="panel"><p className="eyebrow">PORTFOLIO PERFORMANCE</p><h2>Not reported</h2><p>Requires a labelled, eligible evaluation population. No metrics are fabricated.</p></article>
-          <article className="panel"><p className="eyebrow">RECENT ACTIVITY</p><DecisionList decisions={decisions.slice(0, 5)} /></article>
-        </div>
+        experience === "classic" ? (
+          <div className="module-grid classic-dashboard">
+            <article className="panel hero-panel classic-welcome">
+              <p className="eyebrow">UNDERWRITING WORKSPACE</p>
+              <h2>Assess applications with a clear audit trail.</h2>
+              <p>{models.length} model bundle{models.length === 1 ? "" : "s"} available · {mode} data mode</p>
+              {mode === "demo" && <strong className="demo-banner">SYNTHETIC DEMO — NOT FOR CREDIT DECISIONS</strong>}
+              <button type="button" className="primary-action" onClick={() => onNavigate?.("applicant")}>Start an assessment</button>
+            </article>
+            <article className="panel metric-panel"><p className="eyebrow">RECENT RECORDS</p><strong className="large-number">{decisions.length}</strong><p>Latest saved decisions · maximum 20 records loaded</p></article>
+            <article className="panel metric-panel"><p className="eyebrow">MEAN EVENT SCORE</p><strong className="large-number">{(insight.averageProbability * 100).toFixed(1)}%</strong><p>Descriptive average of saved scores, not portfolio default rate</p></article>
+            <article className="panel metric-panel"><p className="eyebrow">ILLUSTRATIVE LOSS SUM</p><strong className="large-number">{insight.expectedLossTotal.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong><p>Recent-record expected-loss proxies; not realized or exposure-weighted loss</p></article>
+            <article className="panel classic-queue"><p className="eyebrow">RECENT DECISION REGISTER</p><DecisionList decisions={decisions.slice(0, 5)} /></article>
+            <article className="panel"><p className="eyebrow">PERFORMANCE EVIDENCE</p><h2>Not reported</h2><p>Discrimination, calibration, fairness, and outcome monitoring require eligible labelled evaluation data. No performance is inferred from individual decisions.</p></article>
+          </div>
+        ) : (
+          <div className="innovative-dashboard">
+            <section className="instrument-strip" aria-label="Recent decision telemetry">
+              <article><span>RECORDS / 20</span><strong>{decisions.length.toString().padStart(2, "0")}</strong></article>
+              <article><span>MEAN EVENT SCORE</span><strong>{(insight.averageProbability * 100).toFixed(1)}%</strong></article>
+              <article><span>EXPECTED-LOSS PROXY SUM</span><strong>{insight.expectedLossTotal.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong></article>
+              <article><span>MODEL BUNDLES</span><strong>{models.length.toString().padStart(2, "0")}</strong></article>
+            </section>
+            <section className="module-grid">
+              <article className="panel hero-panel">
+                <p className="eyebrow">SYSTEM / {mode.toUpperCase()}</p>
+                <h2>{mode === "demo" ? "Synthetic environment active" : "Decision system status"}</h2>
+                <p>{mode === "demo" ? "Scores are generated by explicitly synthetic demo models. Do not use for real lending." : "Home Credit TARGET is an event label; its outcome horizon is not verified."}</p>
+                <button type="button" className="primary-action" onClick={() => onNavigate?.("applicant")}>Open signal lab ↗</button>
+              </article>
+              <article className="panel risk-distribution">
+                <p className="eyebrow">SAVED-SCORE DISTRIBUTION / RECENT RECORDS</p>
+                <h2>Event probability bands</h2>
+                {insight.bands.map((count, index) => (
+                  <div className="risk-band" key={index}>
+                    <span>{index * 20}–{(index + 1) * 20}%</span>
+                    <div><i style={{ width: `${decisions.length ? count / decisions.length * 100 : 0}%` }} /></div>
+                    <strong>{count}</strong>
+                  </div>
+                ))}
+                <small>Descriptive counts only; saved decisions are not a representative portfolio sample.</small>
+              </article>
+              <article className="panel recommendation-mix">
+                <p className="eyebrow">POLICY OUTPUT MIX / RECENT RECORDS</p>
+                <h2>Recorded recommendations</h2>
+                {["approve", "review", "reject"].map((recommendation) => (
+                  <p key={recommendation}><span>{recommendation}</span><strong>{insight.recommendations[recommendation] ?? 0}</strong></p>
+                ))}
+                <small>Recommendations reflect each model bundle's configured threshold.</small>
+              </article>
+              <article className="panel"><p className="eyebrow">EVIDENCE STATUS</p><h2>Outcomes unavailable</h2><p>Calibration, realized losses, fairness, and drift are not measured from this decision ledger.</p></article>
+            </section>
+          </div>
+        )
       )}
       {active === "models" && (
         <div className="module-grid">
@@ -94,14 +198,26 @@ export function ModuleView({ active }: { active: ModuleKey }) {
       )}
       {active === "policy" && (
         <section className="panel policy-lab">
-          <p>Offline decision simulation only. It reports applicant counts, not exposure-weighted booked rates or realized losses.</p>
+          <p>Offline threshold simulation over the scores you provide. It reports counts and shares only; it does not estimate realized loss, eligibility, or approval performance.</p>
           <label>Event probabilities, comma separated<input value={policyInputs.probabilities} onChange={(event) => setPolicyInputs({ ...policyInputs, probabilities: event.target.value })} /></label>
           <div className="field-grid">
             <label>Auto-approval threshold<input type="number" min="0" max="1" step="0.01" value={policyInputs.approve} onChange={(event) => setPolicyInputs({ ...policyInputs, approve: event.target.value })} /></label>
             <label>Reject threshold<input type="number" min="0" max="1" step="0.01" value={policyInputs.reject} onChange={(event) => setPolicyInputs({ ...policyInputs, reject: event.target.value })} /></label>
           </div>
           <button onClick={runPolicy}>Simulate policy</button>
-          {policyResult && <pre>{JSON.stringify(policyResult, null, 2)}</pre>}
+          {policyResult && (
+            <div className="policy-result" aria-live="polite">
+              <div><strong>{policyResult.applicants}</strong><span>applicants simulated</span></div>
+              <div><strong>{policyResult.approve}</strong><span>auto-approve · {(policyResult.approval_rate * 100).toFixed(1)}%</span></div>
+              <div><strong>{policyResult.manual_review}</strong><span>manual review · {(policyResult.review_rate * 100).toFixed(1)}%</span></div>
+              <div><strong>{policyResult.reject}</strong><span>reject · {(policyResult.rejection_rate * 100).toFixed(1)}%</span></div>
+              <div className="policy-bar" role="img" aria-label={`${(policyResult.approval_rate * 100).toFixed(1)}% approve, ${(policyResult.review_rate * 100).toFixed(1)}% review, ${(policyResult.rejection_rate * 100).toFixed(1)}% reject`}>
+                <i className="approve" style={{ width: `${policyResult.approval_rate * 100}%` }} />
+                <i className="review" style={{ width: `${policyResult.review_rate * 100}%` }} />
+                <i className="reject" style={{ width: `${policyResult.rejection_rate * 100}%` }} />
+              </div>
+            </div>
+          )}
         </section>
       )}
       {active === "explain" && (
@@ -115,7 +231,13 @@ export function ModuleView({ active }: { active: ModuleKey }) {
       )}
       {active === "portfolio" && (
         <section className="panel">
-          <h2>Persisted decision explorer</h2><p>Decision records are shown individually. They are not a representative portfolio sample.</p>
+          <h2>Persisted decision explorer</h2>
+          <p>{decisions.length} most recent saved records. Aggregate summaries describe this limited decision ledger, not a representative portfolio sample.</p>
+          <div className="portfolio-summary">
+            <div><span>Mean event score</span><strong>{(insight.averageProbability * 100).toFixed(1)}%</strong></div>
+            <div><span>Illustrative expected-loss sum</span><strong>{insight.expectedLossTotal.toLocaleString(undefined, { maximumFractionDigits: 2 })}</strong></div>
+            <div><span>Approve / review / reject</span><strong>{insight.recommendations.approve ?? 0} / {insight.recommendations.review ?? 0} / {insight.recommendations.reject ?? 0}</strong></div>
+          </div>
           <DecisionList decisions={decisions} />
         </section>
       )}

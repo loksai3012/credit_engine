@@ -14,13 +14,18 @@ export function ClassicApp() {
   const [status, setStatus] = useState("Checking API…");
   const [decisions, setDecisions] = useState<Decision[]>([]);
   useEffect(() => {
-    Promise.all([api.ready(), api.decisions()])
+    Promise.allSettled([api.ready(), api.decisions()])
       .then(([ready, ledger]) => {
-        setStatus(ready.status === "ready" ? `API ready · ${ready.data_mode}` : "API live · model not ready");
-        setDecisions(ledger.decisions);
-      })
-      .catch(() => setStatus("API unavailable · check backend at 127.0.0.1:8000"));
-  }, [active]);
+        if (ledger.status === "fulfilled") setDecisions(ledger.value.decisions);
+        if (ready.status === "fulfilled") {
+          setStatus(`API ready · ${ready.value.data_mode}`);
+        } else {
+          setStatus(ledger.status === "fulfilled"
+            ? "API live · model bundle not ready"
+            : "API unavailable · check backend at 127.0.0.1:8000");
+        }
+      });
+  }, []);
   return (
     <div className="classic-shell">
       <header className="classic-header">
@@ -33,7 +38,7 @@ export function ClassicApp() {
           {modules.map(([key, title]) => <button key={key} aria-current={active === key ? "page" : undefined} onClick={() => setActive(key)}>{title}</button>)}
           <div className="classic-ledger-count"><span>Saved decisions</span><strong>{decisions.length}</strong></div>
         </nav>
-        <ModuleView active={active} />
+        <ModuleView active={active} experience="classic" onNavigate={setActive} />
       </div>
     </div>
   );

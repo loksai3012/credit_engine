@@ -27,6 +27,7 @@ export interface ModelInfo {
 export interface ScoreResult {
   decision_id: string;
   target_event_probability: number;
+  risk_threshold: number;
   recommendation: string;
   expected_loss: number;
   data_mode: string;
