@@ -1,0 +1,2072 @@
+{
+  "missingness": {
+    "application_train.csv": {
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "TARGET": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NAME_CONTRACT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CODE_GENDER": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "FLAG_OWN_CAR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "FLAG_OWN_REALTY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CNT_CHILDREN": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_INCOME_TOTAL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_ANNUITY": {
+        "missing_count": 12,
+        "missing_percent": 0.003902299429939092,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_GOODS_PRICE": {
+        "missing_count": 278,
+        "missing_percent": 0.09040327012692229,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_TYPE_SUITE": {
+        "missing_count": 1292,
+        "missing_percent": 0.42014757195677555,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_INCOME_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_EDUCATION_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_FAMILY_STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_HOUSING_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "REGION_POPULATION_RELATIVE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_BIRTH": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_EMPLOYED": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_REGISTRATION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_ID_PUBLISH": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "OWN_CAR_AGE": {
+        "missing_count": 202929,
+        "missing_percent": 65.9908100848425,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLAG_MOBIL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_EMP_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_WORK_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_CONT_MOBILE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_EMAIL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "OCCUPATION_TYPE": {
+        "missing_count": 96391,
+        "missing_percent": 31.345545362604916,
+        "duckdb_type": "VARCHAR"
+      },
+      "CNT_FAM_MEMBERS": {
+        "missing_count": 2,
+        "missing_percent": 0.0006503832383231819,
+        "duckdb_type": "DOUBLE"
+      },
+      "REGION_RATING_CLIENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REGION_RATING_CLIENT_W_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_REGION_NOT_LIVE_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_REGION_NOT_WORK_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "LIVE_REGION_NOT_WORK_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_CITY_NOT_LIVE_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_CITY_NOT_WORK_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "LIVE_CITY_NOT_WORK_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "ORGANIZATION_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "EXT_SOURCE_1": {
+        "missing_count": 173378,
+        "missing_percent": 56.381072546998325,
+        "duckdb_type": "DOUBLE"
+      },
+      "EXT_SOURCE_2": {
+        "missing_count": 660,
+        "missing_percent": 0.21462646864665005,
+        "duckdb_type": "DOUBLE"
+      },
+      "EXT_SOURCE_3": {
+        "missing_count": 60965,
+        "missing_percent": 19.825307062186393,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_AVG": {
+        "missing_count": 156061,
+        "missing_percent": 50.74972927797705,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_AVG": {
+        "missing_count": 179943,
+        "missing_percent": 58.51595552679416,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_AVG": {
+        "missing_count": 150007,
+        "missing_percent": 48.781019215572776,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_AVG": {
+        "missing_count": 204488,
+        "missing_percent": 66.49778381911543,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_AVG": {
+        "missing_count": 214865,
+        "missing_percent": 69.87229725115525,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_AVG": {
+        "missing_count": 163891,
+        "missing_percent": 53.29597965601231,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_AVG": {
+        "missing_count": 154828,
+        "missing_percent": 50.3487680115508,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_AVG": {
+        "missing_count": 153020,
+        "missing_percent": 49.76082156410665,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_AVG": {
+        "missing_count": 208642,
+        "missing_percent": 67.84862980511267,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_AVG": {
+        "missing_count": 182590,
+        "missing_percent": 59.376737742714894,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_AVG": {
+        "missing_count": 210199,
+        "missing_percent": 68.35495315614726,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_AVG": {
+        "missing_count": 154350,
+        "missing_percent": 50.193326417591564,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_AVG": {
+        "missing_count": 213514,
+        "missing_percent": 69.43296337366793,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_AVG": {
+        "missing_count": 169682,
+        "missing_percent": 55.17916432257708,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_MODE": {
+        "missing_count": 156061,
+        "missing_percent": 50.74972927797705,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_MODE": {
+        "missing_count": 179943,
+        "missing_percent": 58.51595552679416,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_MODE": {
+        "missing_count": 150007,
+        "missing_percent": 48.781019215572776,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_MODE": {
+        "missing_count": 204488,
+        "missing_percent": 66.49778381911543,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_MODE": {
+        "missing_count": 214865,
+        "missing_percent": 69.87229725115525,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_MODE": {
+        "missing_count": 163891,
+        "missing_percent": 53.29597965601231,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_MODE": {
+        "missing_count": 154828,
+        "missing_percent": 50.3487680115508,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_MODE": {
+        "missing_count": 153020,
+        "missing_percent": 49.76082156410665,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_MODE": {
+        "missing_count": 208642,
+        "missing_percent": 67.84862980511267,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_MODE": {
+        "missing_count": 182590,
+        "missing_percent": 59.376737742714894,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_MODE": {
+        "missing_count": 210199,
+        "missing_percent": 68.35495315614726,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_MODE": {
+        "missing_count": 154350,
+        "missing_percent": 50.193326417591564,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_MODE": {
+        "missing_count": 213514,
+        "missing_percent": 69.43296337366793,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_MODE": {
+        "missing_count": 169682,
+        "missing_percent": 55.17916432257708,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_MEDI": {
+        "missing_count": 156061,
+        "missing_percent": 50.74972927797705,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_MEDI": {
+        "missing_count": 179943,
+        "missing_percent": 58.51595552679416,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_MEDI": {
+        "missing_count": 150007,
+        "missing_percent": 48.781019215572776,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_MEDI": {
+        "missing_count": 204488,
+        "missing_percent": 66.49778381911543,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_MEDI": {
+        "missing_count": 214865,
+        "missing_percent": 69.87229725115525,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_MEDI": {
+        "missing_count": 163891,
+        "missing_percent": 53.29597965601231,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_MEDI": {
+        "missing_count": 154828,
+        "missing_percent": 50.3487680115508,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_MEDI": {
+        "missing_count": 153020,
+        "missing_percent": 49.76082156410665,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_MEDI": {
+        "missing_count": 208642,
+        "missing_percent": 67.84862980511267,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_MEDI": {
+        "missing_count": 182590,
+        "missing_percent": 59.376737742714894,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_MEDI": {
+        "missing_count": 210199,
+        "missing_percent": 68.35495315614726,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_MEDI": {
+        "missing_count": 154350,
+        "missing_percent": 50.193326417591564,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_MEDI": {
+        "missing_count": 213514,
+        "missing_percent": 69.43296337366793,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_MEDI": {
+        "missing_count": 169682,
+        "missing_percent": 55.17916432257708,
+        "duckdb_type": "DOUBLE"
+      },
+      "FONDKAPREMONT_MODE": {
+        "missing_count": 210295,
+        "missing_percent": 68.38617155158677,
+        "duckdb_type": "VARCHAR"
+      },
+      "HOUSETYPE_MODE": {
+        "missing_count": 154297,
+        "missing_percent": 50.176091261776,
+        "duckdb_type": "VARCHAR"
+      },
+      "TOTALAREA_MODE": {
+        "missing_count": 148431,
+        "missing_percent": 48.26851722377411,
+        "duckdb_type": "DOUBLE"
+      },
+      "WALLSMATERIAL_MODE": {
+        "missing_count": 156341,
+        "missing_percent": 50.8407829313423,
+        "duckdb_type": "VARCHAR"
+      },
+      "EMERGENCYSTATE_MODE": {
+        "missing_count": 145755,
+        "missing_percent": 47.39830445089769,
+        "duckdb_type": "BOOLEAN"
+      },
+      "OBS_30_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 1021,
+        "missing_percent": 0.3320206431639844,
+        "duckdb_type": "DOUBLE"
+      },
+      "DEF_30_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 1021,
+        "missing_percent": 0.3320206431639844,
+        "duckdb_type": "DOUBLE"
+      },
+      "OBS_60_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 1021,
+        "missing_percent": 0.3320206431639844,
+        "duckdb_type": "DOUBLE"
+      },
+      "DEF_60_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 1021,
+        "missing_percent": 0.3320206431639844,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_LAST_PHONE_CHANGE": {
+        "missing_count": 1,
+        "missing_percent": 0.00032519161916159093,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLAG_DOCUMENT_2": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_3": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_4": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_5": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_6": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_7": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_8": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_9": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_10": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_11": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_12": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_13": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_14": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_15": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_16": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_17": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_18": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_19": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_20": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_21": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_REQ_CREDIT_BUREAU_HOUR": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_DAY": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_WEEK": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_MON": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_QRT": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_YEAR": {
+        "missing_count": 41519,
+        "missing_percent": 13.501630835970097,
+        "duckdb_type": "DOUBLE"
+      }
+    },
+    "application_test.csv": {
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NAME_CONTRACT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CODE_GENDER": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "FLAG_OWN_CAR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "FLAG_OWN_REALTY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CNT_CHILDREN": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_INCOME_TOTAL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_ANNUITY": {
+        "missing_count": 24,
+        "missing_percent": 0.04923682914820286,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_GOODS_PRICE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_TYPE_SUITE": {
+        "missing_count": 911,
+        "missing_percent": 1.8689479730838665,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_INCOME_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_EDUCATION_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_FAMILY_STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_HOUSING_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "REGION_POPULATION_RELATIVE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_BIRTH": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_EMPLOYED": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_REGISTRATION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_ID_PUBLISH": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "OWN_CAR_AGE": {
+        "missing_count": 32312,
+        "missing_percent": 66.28918430986378,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLAG_MOBIL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_EMP_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_WORK_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_CONT_MOBILE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_PHONE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_EMAIL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "OCCUPATION_TYPE": {
+        "missing_count": 15605,
+        "missing_percent": 32.014196619071065,
+        "duckdb_type": "VARCHAR"
+      },
+      "CNT_FAM_MEMBERS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "REGION_RATING_CLIENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REGION_RATING_CLIENT_W_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_REGION_NOT_LIVE_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_REGION_NOT_WORK_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "LIVE_REGION_NOT_WORK_REGION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_CITY_NOT_LIVE_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "REG_CITY_NOT_WORK_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "LIVE_CITY_NOT_WORK_CITY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "ORGANIZATION_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "EXT_SOURCE_1": {
+        "missing_count": 20532,
+        "missing_percent": 42.12210733628755,
+        "duckdb_type": "DOUBLE"
+      },
+      "EXT_SOURCE_2": {
+        "missing_count": 8,
+        "missing_percent": 0.016412276382734285,
+        "duckdb_type": "DOUBLE"
+      },
+      "EXT_SOURCE_3": {
+        "missing_count": 8668,
+        "missing_percent": 17.7827014606926,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_AVG": {
+        "missing_count": 23887,
+        "missing_percent": 49.00500574429673,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_AVG": {
+        "missing_count": 27641,
+        "missing_percent": 56.7064664368948,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_AVG": {
+        "missing_count": 22856,
+        "missing_percent": 46.88987362547185,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_AVG": {
+        "missing_count": 31818,
+        "missing_percent": 65.27572624322994,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_AVG": {
+        "missing_count": 33495,
+        "missing_percent": 68.71614967996061,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_AVG": {
+        "missing_count": 25189,
+        "missing_percent": 51.67610372558674,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_AVG": {
+        "missing_count": 23579,
+        "missing_percent": 48.373133103561464,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_AVG": {
+        "missing_count": 23321,
+        "missing_percent": 47.84383719021829,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_AVG": {
+        "missing_count": 32466,
+        "missing_percent": 66.60512063023141,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_AVG": {
+        "missing_count": 28254,
+        "missing_percent": 57.96405711472181,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_AVG": {
+        "missing_count": 32780,
+        "missing_percent": 67.24930247825374,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_AVG": {
+        "missing_count": 23552,
+        "missing_percent": 48.317741670769735,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_AVG": {
+        "missing_count": 33347,
+        "missing_percent": 68.41252256688003,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_AVG": {
+        "missing_count": 26084,
+        "missing_percent": 53.512227145905136,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_MODE": {
+        "missing_count": 23887,
+        "missing_percent": 49.00500574429673,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_MODE": {
+        "missing_count": 27641,
+        "missing_percent": 56.7064664368948,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_MODE": {
+        "missing_count": 22856,
+        "missing_percent": 46.88987362547185,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_MODE": {
+        "missing_count": 31818,
+        "missing_percent": 65.27572624322994,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_MODE": {
+        "missing_count": 33495,
+        "missing_percent": 68.71614967996061,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_MODE": {
+        "missing_count": 25189,
+        "missing_percent": 51.67610372558674,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_MODE": {
+        "missing_count": 23579,
+        "missing_percent": 48.373133103561464,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_MODE": {
+        "missing_count": 23321,
+        "missing_percent": 47.84383719021829,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_MODE": {
+        "missing_count": 32466,
+        "missing_percent": 66.60512063023141,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_MODE": {
+        "missing_count": 28254,
+        "missing_percent": 57.96405711472181,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_MODE": {
+        "missing_count": 32780,
+        "missing_percent": 67.24930247825374,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_MODE": {
+        "missing_count": 23552,
+        "missing_percent": 48.317741670769735,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_MODE": {
+        "missing_count": 33347,
+        "missing_percent": 68.41252256688003,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_MODE": {
+        "missing_count": 26084,
+        "missing_percent": 53.512227145905136,
+        "duckdb_type": "DOUBLE"
+      },
+      "APARTMENTS_MEDI": {
+        "missing_count": 23887,
+        "missing_percent": 49.00500574429673,
+        "duckdb_type": "DOUBLE"
+      },
+      "BASEMENTAREA_MEDI": {
+        "missing_count": 27641,
+        "missing_percent": 56.7064664368948,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BEGINEXPLUATATION_MEDI": {
+        "missing_count": 22856,
+        "missing_percent": 46.88987362547185,
+        "duckdb_type": "DOUBLE"
+      },
+      "YEARS_BUILD_MEDI": {
+        "missing_count": 31818,
+        "missing_percent": 65.27572624322994,
+        "duckdb_type": "DOUBLE"
+      },
+      "COMMONAREA_MEDI": {
+        "missing_count": 33495,
+        "missing_percent": 68.71614967996061,
+        "duckdb_type": "DOUBLE"
+      },
+      "ELEVATORS_MEDI": {
+        "missing_count": 25189,
+        "missing_percent": 51.67610372558674,
+        "duckdb_type": "DOUBLE"
+      },
+      "ENTRANCES_MEDI": {
+        "missing_count": 23579,
+        "missing_percent": 48.373133103561464,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMAX_MEDI": {
+        "missing_count": 23321,
+        "missing_percent": 47.84383719021829,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLOORSMIN_MEDI": {
+        "missing_count": 32466,
+        "missing_percent": 66.60512063023141,
+        "duckdb_type": "DOUBLE"
+      },
+      "LANDAREA_MEDI": {
+        "missing_count": 28254,
+        "missing_percent": 57.96405711472181,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAPARTMENTS_MEDI": {
+        "missing_count": 32780,
+        "missing_percent": 67.24930247825374,
+        "duckdb_type": "DOUBLE"
+      },
+      "LIVINGAREA_MEDI": {
+        "missing_count": 23552,
+        "missing_percent": 48.317741670769735,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAPARTMENTS_MEDI": {
+        "missing_count": 33347,
+        "missing_percent": 68.41252256688003,
+        "duckdb_type": "DOUBLE"
+      },
+      "NONLIVINGAREA_MEDI": {
+        "missing_count": 26084,
+        "missing_percent": 53.512227145905136,
+        "duckdb_type": "DOUBLE"
+      },
+      "FONDKAPREMONT_MODE": {
+        "missing_count": 32797,
+        "missing_percent": 67.28417856556705,
+        "duckdb_type": "VARCHAR"
+      },
+      "HOUSETYPE_MODE": {
+        "missing_count": 23619,
+        "missing_percent": 48.45519448547513,
+        "duckdb_type": "VARCHAR"
+      },
+      "TOTALAREA_MODE": {
+        "missing_count": 22624,
+        "missing_percent": 46.41391761037256,
+        "duckdb_type": "DOUBLE"
+      },
+      "WALLSMATERIAL_MODE": {
+        "missing_count": 23893,
+        "missing_percent": 49.017314951583785,
+        "duckdb_type": "VARCHAR"
+      },
+      "EMERGENCYSTATE_MODE": {
+        "missing_count": 22209,
+        "missing_percent": 45.56253077301822,
+        "duckdb_type": "BOOLEAN"
+      },
+      "OBS_30_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 29,
+        "missing_percent": 0.05949450188741178,
+        "duckdb_type": "DOUBLE"
+      },
+      "DEF_30_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 29,
+        "missing_percent": 0.05949450188741178,
+        "duckdb_type": "DOUBLE"
+      },
+      "OBS_60_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 29,
+        "missing_percent": 0.05949450188741178,
+        "duckdb_type": "DOUBLE"
+      },
+      "DEF_60_CNT_SOCIAL_CIRCLE": {
+        "missing_count": 29,
+        "missing_percent": 0.05949450188741178,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_LAST_PHONE_CHANGE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "FLAG_DOCUMENT_2": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_3": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_4": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_5": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_6": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_7": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_8": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_9": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_10": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_11": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_12": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_13": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_14": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_15": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_16": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_17": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_18": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_19": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_20": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_DOCUMENT_21": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_REQ_CREDIT_BUREAU_HOUR": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_DAY": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_WEEK": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_MON": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_QRT": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_REQ_CREDIT_BUREAU_YEAR": {
+        "missing_count": 6049,
+        "missing_percent": 12.409732479894961,
+        "duckdb_type": "DOUBLE"
+      }
+    },
+    "bureau.csv": {
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_ID_BUREAU": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "CREDIT_ACTIVE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CREDIT_CURRENCY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "DAYS_CREDIT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "CREDIT_DAY_OVERDUE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_CREDIT_ENDDATE": {
+        "missing_count": 105553,
+        "missing_percent": 6.149573416420613,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_ENDDATE_FACT": {
+        "missing_count": 633653,
+        "missing_percent": 36.916957775100386,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT_MAX_OVERDUE": {
+        "missing_count": 1124488,
+        "missing_percent": 65.51326359159837,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_CREDIT_PROLONG": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_CREDIT_SUM": {
+        "missing_count": 13,
+        "missing_percent": 0.0007573868522303295,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT_SUM_DEBT": {
+        "missing_count": 257669,
+        "missing_percent": 15.011931755948982,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT_SUM_LIMIT": {
+        "missing_count": 591780,
+        "missing_percent": 34.47741472406649,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT_SUM_OVERDUE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "CREDIT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "DAYS_CREDIT_UPDATE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_ANNUITY": {
+        "missing_count": 1226791,
+        "missing_percent": 71.4734902949614,
+        "duckdb_type": "DOUBLE"
+      }
+    },
+    "bureau_balance.csv": {
+      "SK_ID_BUREAU": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "MONTHS_BALANCE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      }
+    },
+    "previous_application.csv": {
+      "SK_ID_PREV": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NAME_CONTRACT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "AMT_ANNUITY": {
+        "missing_count": 372235,
+        "missing_percent": 22.286665062081866,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_APPLICATION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT": {
+        "missing_count": 1,
+        "missing_percent": 5.9872567227912114e-05,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_DOWN_PAYMENT": {
+        "missing_count": 895844,
+        "missing_percent": 53.636480115721696,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_GOODS_PRICE": {
+        "missing_count": 385515,
+        "missing_percent": 23.08177275486854,
+        "duckdb_type": "DOUBLE"
+      },
+      "WEEKDAY_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "HOUR_APPR_PROCESS_START": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "FLAG_LAST_APPL_PER_CONTRACT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NFLAG_LAST_APPL_IN_DAY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "RATE_DOWN_PAYMENT": {
+        "missing_count": 895844,
+        "missing_percent": 53.636480115721696,
+        "duckdb_type": "DOUBLE"
+      },
+      "RATE_INTEREST_PRIMARY": {
+        "missing_count": 1664263,
+        "missing_percent": 99.6436983524267,
+        "duckdb_type": "DOUBLE"
+      },
+      "RATE_INTEREST_PRIVILEGED": {
+        "missing_count": 1664263,
+        "missing_percent": 99.6436983524267,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_CASH_LOAN_PURPOSE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_CONTRACT_STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "DAYS_DECISION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NAME_PAYMENT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CODE_REJECT_REASON": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_TYPE_SUITE": {
+        "missing_count": 820405,
+        "missing_percent": 49.11975351661524,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_CLIENT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_GOODS_CATEGORY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_PORTFOLIO": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "NAME_PRODUCT_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CHANNEL_TYPE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "SELLERPLACE_AREA": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NAME_SELLER_INDUSTRY": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "CNT_PAYMENT": {
+        "missing_count": 372230,
+        "missing_percent": 22.286365699245724,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_YIELD_GROUP": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "PRODUCT_COMBINATION": {
+        "missing_count": 346,
+        "missing_percent": 0.02071590826085759,
+        "duckdb_type": "VARCHAR"
+      },
+      "DAYS_FIRST_DRAWING": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_FIRST_DUE": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_LAST_DUE_1ST_VERSION": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_LAST_DUE": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_TERMINATION": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      },
+      "NFLAG_INSURED_ON_APPROVAL": {
+        "missing_count": 673065,
+        "missing_percent": 40.29812946125467,
+        "duckdb_type": "DOUBLE"
+      }
+    },
+    "POS_CASH_balance.csv": {
+      "SK_ID_PREV": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "MONTHS_BALANCE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "CNT_INSTALMENT": {
+        "missing_count": 26071,
+        "missing_percent": 0.26067460038926715,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_INSTALMENT_FUTURE": {
+        "missing_count": 26087,
+        "missing_percent": 0.2608345786642174,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_CONTRACT_STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "SK_DPD": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_DPD_DEF": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      }
+    },
+    "installments_payments.csv": {
+      "SK_ID_PREV": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "NUM_INSTALMENT_VERSION": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "NUM_INSTALMENT_NUMBER": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "DAYS_INSTALMENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "DAYS_ENTRY_PAYMENT": {
+        "missing_count": 2905,
+        "missing_percent": 0.02135181462126695,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_INSTALMENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_PAYMENT": {
+        "missing_count": 2905,
+        "missing_percent": 0.02135181462126695,
+        "duckdb_type": "DOUBLE"
+      }
+    },
+    "credit_card_balance.csv": {
+      "SK_ID_PREV": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_ID_CURR": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "MONTHS_BALANCE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_BALANCE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_CREDIT_LIMIT_ACTUAL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "AMT_DRAWINGS_ATM_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_DRAWINGS_CURRENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_DRAWINGS_OTHER_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_DRAWINGS_POS_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_INST_MIN_REGULARITY": {
+        "missing_count": 305236,
+        "missing_percent": 7.948208374736219,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_PAYMENT_CURRENT": {
+        "missing_count": 767988,
+        "missing_percent": 19.998062657409086,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_PAYMENT_TOTAL_CURRENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_RECEIVABLE_PRINCIPAL": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_RECIVABLE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "AMT_TOTAL_RECEIVABLE": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_DRAWINGS_ATM_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_DRAWINGS_CURRENT": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "CNT_DRAWINGS_OTHER_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_DRAWINGS_POS_CURRENT": {
+        "missing_count": 749816,
+        "missing_percent": 19.52487193748841,
+        "duckdb_type": "DOUBLE"
+      },
+      "CNT_INSTALMENT_MATURE_CUM": {
+        "missing_count": 305236,
+        "missing_percent": 7.948208374736219,
+        "duckdb_type": "DOUBLE"
+      },
+      "NAME_CONTRACT_STATUS": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "VARCHAR"
+      },
+      "SK_DPD": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      },
+      "SK_DPD_DEF": {
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "duckdb_type": "BIGINT"
+      }
+    }
+  },
+  "schemas": {
+    "application_train.csv": {
+      "SK_ID_CURR": "BIGINT",
+      "TARGET": "BIGINT",
+      "NAME_CONTRACT_TYPE": "VARCHAR",
+      "CODE_GENDER": "VARCHAR",
+      "FLAG_OWN_CAR": "VARCHAR",
+      "FLAG_OWN_REALTY": "VARCHAR",
+      "CNT_CHILDREN": "BIGINT",
+      "AMT_INCOME_TOTAL": "DOUBLE",
+      "AMT_CREDIT": "DOUBLE",
+      "AMT_ANNUITY": "DOUBLE",
+      "AMT_GOODS_PRICE": "DOUBLE",
+      "NAME_TYPE_SUITE": "VARCHAR",
+      "NAME_INCOME_TYPE": "VARCHAR",
+      "NAME_EDUCATION_TYPE": "VARCHAR",
+      "NAME_FAMILY_STATUS": "VARCHAR",
+      "NAME_HOUSING_TYPE": "VARCHAR",
+      "REGION_POPULATION_RELATIVE": "DOUBLE",
+      "DAYS_BIRTH": "BIGINT",
+      "DAYS_EMPLOYED": "BIGINT",
+      "DAYS_REGISTRATION": "DOUBLE",
+      "DAYS_ID_PUBLISH": "BIGINT",
+      "OWN_CAR_AGE": "DOUBLE",
+      "FLAG_MOBIL": "BIGINT",
+      "FLAG_EMP_PHONE": "BIGINT",
+      "FLAG_WORK_PHONE": "BIGINT",
+      "FLAG_CONT_MOBILE": "BIGINT",
+      "FLAG_PHONE": "BIGINT",
+      "FLAG_EMAIL": "BIGINT",
+      "OCCUPATION_TYPE": "VARCHAR",
+      "CNT_FAM_MEMBERS": "DOUBLE",
+      "REGION_RATING_CLIENT": "BIGINT",
+      "REGION_RATING_CLIENT_W_CITY": "BIGINT",
+      "WEEKDAY_APPR_PROCESS_START": "VARCHAR",
+      "HOUR_APPR_PROCESS_START": "BIGINT",
+      "REG_REGION_NOT_LIVE_REGION": "BIGINT",
+      "REG_REGION_NOT_WORK_REGION": "BIGINT",
+      "LIVE_REGION_NOT_WORK_REGION": "BIGINT",
+      "REG_CITY_NOT_LIVE_CITY": "BIGINT",
+      "REG_CITY_NOT_WORK_CITY": "BIGINT",
+      "LIVE_CITY_NOT_WORK_CITY": "BIGINT",
+      "ORGANIZATION_TYPE": "VARCHAR",
+      "EXT_SOURCE_1": "DOUBLE",
+      "EXT_SOURCE_2": "DOUBLE",
+      "EXT_SOURCE_3": "DOUBLE",
+      "APARTMENTS_AVG": "DOUBLE",
+      "BASEMENTAREA_AVG": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_AVG": "DOUBLE",
+      "YEARS_BUILD_AVG": "DOUBLE",
+      "COMMONAREA_AVG": "DOUBLE",
+      "ELEVATORS_AVG": "DOUBLE",
+      "ENTRANCES_AVG": "DOUBLE",
+      "FLOORSMAX_AVG": "DOUBLE",
+      "FLOORSMIN_AVG": "DOUBLE",
+      "LANDAREA_AVG": "DOUBLE",
+      "LIVINGAPARTMENTS_AVG": "DOUBLE",
+      "LIVINGAREA_AVG": "DOUBLE",
+      "NONLIVINGAPARTMENTS_AVG": "DOUBLE",
+      "NONLIVINGAREA_AVG": "DOUBLE",
+      "APARTMENTS_MODE": "DOUBLE",
+      "BASEMENTAREA_MODE": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_MODE": "DOUBLE",
+      "YEARS_BUILD_MODE": "DOUBLE",
+      "COMMONAREA_MODE": "DOUBLE",
+      "ELEVATORS_MODE": "DOUBLE",
+      "ENTRANCES_MODE": "DOUBLE",
+      "FLOORSMAX_MODE": "DOUBLE",
+      "FLOORSMIN_MODE": "DOUBLE",
+      "LANDAREA_MODE": "DOUBLE",
+      "LIVINGAPARTMENTS_MODE": "DOUBLE",
+      "LIVINGAREA_MODE": "DOUBLE",
+      "NONLIVINGAPARTMENTS_MODE": "DOUBLE",
+      "NONLIVINGAREA_MODE": "DOUBLE",
+      "APARTMENTS_MEDI": "DOUBLE",
+      "BASEMENTAREA_MEDI": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_MEDI": "DOUBLE",
+      "YEARS_BUILD_MEDI": "DOUBLE",
+      "COMMONAREA_MEDI": "DOUBLE",
+      "ELEVATORS_MEDI": "DOUBLE",
+      "ENTRANCES_MEDI": "DOUBLE",
+      "FLOORSMAX_MEDI": "DOUBLE",
+      "FLOORSMIN_MEDI": "DOUBLE",
+      "LANDAREA_MEDI": "DOUBLE",
+      "LIVINGAPARTMENTS_MEDI": "DOUBLE",
+      "LIVINGAREA_MEDI": "DOUBLE",
+      "NONLIVINGAPARTMENTS_MEDI": "DOUBLE",
+      "NONLIVINGAREA_MEDI": "DOUBLE",
+      "FONDKAPREMONT_MODE": "VARCHAR",
+      "HOUSETYPE_MODE": "VARCHAR",
+      "TOTALAREA_MODE": "DOUBLE",
+      "WALLSMATERIAL_MODE": "VARCHAR",
+      "EMERGENCYSTATE_MODE": "BOOLEAN",
+      "OBS_30_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DEF_30_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "OBS_60_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DEF_60_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DAYS_LAST_PHONE_CHANGE": "DOUBLE",
+      "FLAG_DOCUMENT_2": "BIGINT",
+      "FLAG_DOCUMENT_3": "BIGINT",
+      "FLAG_DOCUMENT_4": "BIGINT",
+      "FLAG_DOCUMENT_5": "BIGINT",
+      "FLAG_DOCUMENT_6": "BIGINT",
+      "FLAG_DOCUMENT_7": "BIGINT",
+      "FLAG_DOCUMENT_8": "BIGINT",
+      "FLAG_DOCUMENT_9": "BIGINT",
+      "FLAG_DOCUMENT_10": "BIGINT",
+      "FLAG_DOCUMENT_11": "BIGINT",
+      "FLAG_DOCUMENT_12": "BIGINT",
+      "FLAG_DOCUMENT_13": "BIGINT",
+      "FLAG_DOCUMENT_14": "BIGINT",
+      "FLAG_DOCUMENT_15": "BIGINT",
+      "FLAG_DOCUMENT_16": "BIGINT",
+      "FLAG_DOCUMENT_17": "BIGINT",
+      "FLAG_DOCUMENT_18": "BIGINT",
+      "FLAG_DOCUMENT_19": "BIGINT",
+      "FLAG_DOCUMENT_20": "BIGINT",
+      "FLAG_DOCUMENT_21": "BIGINT",
+      "AMT_REQ_CREDIT_BUREAU_HOUR": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_DAY": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_WEEK": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_MON": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_QRT": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_YEAR": "DOUBLE"
+    },
+    "application_test.csv": {
+      "SK_ID_CURR": "BIGINT",
+      "NAME_CONTRACT_TYPE": "VARCHAR",
+      "CODE_GENDER": "VARCHAR",
+      "FLAG_OWN_CAR": "VARCHAR",
+      "FLAG_OWN_REALTY": "VARCHAR",
+      "CNT_CHILDREN": "BIGINT",
+      "AMT_INCOME_TOTAL": "DOUBLE",
+      "AMT_CREDIT": "DOUBLE",
+      "AMT_ANNUITY": "DOUBLE",
+      "AMT_GOODS_PRICE": "DOUBLE",
+      "NAME_TYPE_SUITE": "VARCHAR",
+      "NAME_INCOME_TYPE": "VARCHAR",
+      "NAME_EDUCATION_TYPE": "VARCHAR",
+      "NAME_FAMILY_STATUS": "VARCHAR",
+      "NAME_HOUSING_TYPE": "VARCHAR",
+      "REGION_POPULATION_RELATIVE": "DOUBLE",
+      "DAYS_BIRTH": "BIGINT",
+      "DAYS_EMPLOYED": "BIGINT",
+      "DAYS_REGISTRATION": "DOUBLE",
+      "DAYS_ID_PUBLISH": "BIGINT",
+      "OWN_CAR_AGE": "DOUBLE",
+      "FLAG_MOBIL": "BIGINT",
+      "FLAG_EMP_PHONE": "BIGINT",
+      "FLAG_WORK_PHONE": "BIGINT",
+      "FLAG_CONT_MOBILE": "BIGINT",
+      "FLAG_PHONE": "BIGINT",
+      "FLAG_EMAIL": "BIGINT",
+      "OCCUPATION_TYPE": "VARCHAR",
+      "CNT_FAM_MEMBERS": "DOUBLE",
+      "REGION_RATING_CLIENT": "BIGINT",
+      "REGION_RATING_CLIENT_W_CITY": "BIGINT",
+      "WEEKDAY_APPR_PROCESS_START": "VARCHAR",
+      "HOUR_APPR_PROCESS_START": "BIGINT",
+      "REG_REGION_NOT_LIVE_REGION": "BIGINT",
+      "REG_REGION_NOT_WORK_REGION": "BIGINT",
+      "LIVE_REGION_NOT_WORK_REGION": "BIGINT",
+      "REG_CITY_NOT_LIVE_CITY": "BIGINT",
+      "REG_CITY_NOT_WORK_CITY": "BIGINT",
+      "LIVE_CITY_NOT_WORK_CITY": "BIGINT",
+      "ORGANIZATION_TYPE": "VARCHAR",
+      "EXT_SOURCE_1": "DOUBLE",
+      "EXT_SOURCE_2": "DOUBLE",
+      "EXT_SOURCE_3": "DOUBLE",
+      "APARTMENTS_AVG": "DOUBLE",
+      "BASEMENTAREA_AVG": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_AVG": "DOUBLE",
+      "YEARS_BUILD_AVG": "DOUBLE",
+      "COMMONAREA_AVG": "DOUBLE",
+      "ELEVATORS_AVG": "DOUBLE",
+      "ENTRANCES_AVG": "DOUBLE",
+      "FLOORSMAX_AVG": "DOUBLE",
+      "FLOORSMIN_AVG": "DOUBLE",
+      "LANDAREA_AVG": "DOUBLE",
+      "LIVINGAPARTMENTS_AVG": "DOUBLE",
+      "LIVINGAREA_AVG": "DOUBLE",
+      "NONLIVINGAPARTMENTS_AVG": "DOUBLE",
+      "NONLIVINGAREA_AVG": "DOUBLE",
+      "APARTMENTS_MODE": "DOUBLE",
+      "BASEMENTAREA_MODE": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_MODE": "DOUBLE",
+      "YEARS_BUILD_MODE": "DOUBLE",
+      "COMMONAREA_MODE": "DOUBLE",
+      "ELEVATORS_MODE": "DOUBLE",
+      "ENTRANCES_MODE": "DOUBLE",
+      "FLOORSMAX_MODE": "DOUBLE",
+      "FLOORSMIN_MODE": "DOUBLE",
+      "LANDAREA_MODE": "DOUBLE",
+      "LIVINGAPARTMENTS_MODE": "DOUBLE",
+      "LIVINGAREA_MODE": "DOUBLE",
+      "NONLIVINGAPARTMENTS_MODE": "DOUBLE",
+      "NONLIVINGAREA_MODE": "DOUBLE",
+      "APARTMENTS_MEDI": "DOUBLE",
+      "BASEMENTAREA_MEDI": "DOUBLE",
+      "YEARS_BEGINEXPLUATATION_MEDI": "DOUBLE",
+      "YEARS_BUILD_MEDI": "DOUBLE",
+      "COMMONAREA_MEDI": "DOUBLE",
+      "ELEVATORS_MEDI": "DOUBLE",
+      "ENTRANCES_MEDI": "DOUBLE",
+      "FLOORSMAX_MEDI": "DOUBLE",
+      "FLOORSMIN_MEDI": "DOUBLE",
+      "LANDAREA_MEDI": "DOUBLE",
+      "LIVINGAPARTMENTS_MEDI": "DOUBLE",
+      "LIVINGAREA_MEDI": "DOUBLE",
+      "NONLIVINGAPARTMENTS_MEDI": "DOUBLE",
+      "NONLIVINGAREA_MEDI": "DOUBLE",
+      "FONDKAPREMONT_MODE": "VARCHAR",
+      "HOUSETYPE_MODE": "VARCHAR",
+      "TOTALAREA_MODE": "DOUBLE",
+      "WALLSMATERIAL_MODE": "VARCHAR",
+      "EMERGENCYSTATE_MODE": "BOOLEAN",
+      "OBS_30_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DEF_30_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "OBS_60_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DEF_60_CNT_SOCIAL_CIRCLE": "DOUBLE",
+      "DAYS_LAST_PHONE_CHANGE": "DOUBLE",
+      "FLAG_DOCUMENT_2": "BIGINT",
+      "FLAG_DOCUMENT_3": "BIGINT",
+      "FLAG_DOCUMENT_4": "BIGINT",
+      "FLAG_DOCUMENT_5": "BIGINT",
+      "FLAG_DOCUMENT_6": "BIGINT",
+      "FLAG_DOCUMENT_7": "BIGINT",
+      "FLAG_DOCUMENT_8": "BIGINT",
+      "FLAG_DOCUMENT_9": "BIGINT",
+      "FLAG_DOCUMENT_10": "BIGINT",
+      "FLAG_DOCUMENT_11": "BIGINT",
+      "FLAG_DOCUMENT_12": "BIGINT",
+      "FLAG_DOCUMENT_13": "BIGINT",
+      "FLAG_DOCUMENT_14": "BIGINT",
+      "FLAG_DOCUMENT_15": "BIGINT",
+      "FLAG_DOCUMENT_16": "BIGINT",
+      "FLAG_DOCUMENT_17": "BIGINT",
+      "FLAG_DOCUMENT_18": "BIGINT",
+      "FLAG_DOCUMENT_19": "BIGINT",
+      "FLAG_DOCUMENT_20": "BIGINT",
+      "FLAG_DOCUMENT_21": "BIGINT",
+      "AMT_REQ_CREDIT_BUREAU_HOUR": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_DAY": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_WEEK": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_MON": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_QRT": "DOUBLE",
+      "AMT_REQ_CREDIT_BUREAU_YEAR": "DOUBLE"
+    },
+    "bureau.csv": {
+      "SK_ID_CURR": "BIGINT",
+      "SK_ID_BUREAU": "BIGINT",
+      "CREDIT_ACTIVE": "VARCHAR",
+      "CREDIT_CURRENCY": "VARCHAR",
+      "DAYS_CREDIT": "BIGINT",
+      "CREDIT_DAY_OVERDUE": "BIGINT",
+      "DAYS_CREDIT_ENDDATE": "DOUBLE",
+      "DAYS_ENDDATE_FACT": "DOUBLE",
+      "AMT_CREDIT_MAX_OVERDUE": "DOUBLE",
+      "CNT_CREDIT_PROLONG": "BIGINT",
+      "AMT_CREDIT_SUM": "DOUBLE",
+      "AMT_CREDIT_SUM_DEBT": "DOUBLE",
+      "AMT_CREDIT_SUM_LIMIT": "DOUBLE",
+      "AMT_CREDIT_SUM_OVERDUE": "DOUBLE",
+      "CREDIT_TYPE": "VARCHAR",
+      "DAYS_CREDIT_UPDATE": "BIGINT",
+      "AMT_ANNUITY": "DOUBLE"
+    },
+    "bureau_balance.csv": {
+      "SK_ID_BUREAU": "BIGINT",
+      "MONTHS_BALANCE": "BIGINT",
+      "STATUS": "VARCHAR"
+    },
+    "previous_application.csv": {
+      "SK_ID_PREV": "BIGINT",
+      "SK_ID_CURR": "BIGINT",
+      "NAME_CONTRACT_TYPE": "VARCHAR",
+      "AMT_ANNUITY": "DOUBLE",
+      "AMT_APPLICATION": "DOUBLE",
+      "AMT_CREDIT": "DOUBLE",
+      "AMT_DOWN_PAYMENT": "DOUBLE",
+      "AMT_GOODS_PRICE": "DOUBLE",
+      "WEEKDAY_APPR_PROCESS_START": "VARCHAR",
+      "HOUR_APPR_PROCESS_START": "BIGINT",
+      "FLAG_LAST_APPL_PER_CONTRACT": "VARCHAR",
+      "NFLAG_LAST_APPL_IN_DAY": "BIGINT",
+      "RATE_DOWN_PAYMENT": "DOUBLE",
+      "RATE_INTEREST_PRIMARY": "DOUBLE",
+      "RATE_INTEREST_PRIVILEGED": "DOUBLE",
+      "NAME_CASH_LOAN_PURPOSE": "VARCHAR",
+      "NAME_CONTRACT_STATUS": "VARCHAR",
+      "DAYS_DECISION": "BIGINT",
+      "NAME_PAYMENT_TYPE": "VARCHAR",
+      "CODE_REJECT_REASON": "VARCHAR",
+      "NAME_TYPE_SUITE": "VARCHAR",
+      "NAME_CLIENT_TYPE": "VARCHAR",
+      "NAME_GOODS_CATEGORY": "VARCHAR",
+      "NAME_PORTFOLIO": "VARCHAR",
+      "NAME_PRODUCT_TYPE": "VARCHAR",
+      "CHANNEL_TYPE": "VARCHAR",
+      "SELLERPLACE_AREA": "BIGINT",
+      "NAME_SELLER_INDUSTRY": "VARCHAR",
+      "CNT_PAYMENT": "DOUBLE",
+      "NAME_YIELD_GROUP": "VARCHAR",
+      "PRODUCT_COMBINATION": "VARCHAR",
+      "DAYS_FIRST_DRAWING": "DOUBLE",
+      "DAYS_FIRST_DUE": "DOUBLE",
+      "DAYS_LAST_DUE_1ST_VERSION": "DOUBLE",
+      "DAYS_LAST_DUE": "DOUBLE",
+      "DAYS_TERMINATION": "DOUBLE",
+      "NFLAG_INSURED_ON_APPROVAL": "DOUBLE"
+    },
+    "POS_CASH_balance.csv": {
+      "SK_ID_PREV": "BIGINT",
+      "SK_ID_CURR": "BIGINT",
+      "MONTHS_BALANCE": "BIGINT",
+      "CNT_INSTALMENT": "DOUBLE",
+      "CNT_INSTALMENT_FUTURE": "DOUBLE",
+      "NAME_CONTRACT_STATUS": "VARCHAR",
+      "SK_DPD": "BIGINT",
+      "SK_DPD_DEF": "BIGINT"
+    },
+    "installments_payments.csv": {
+      "SK_ID_PREV": "BIGINT",
+      "SK_ID_CURR": "BIGINT",
+      "NUM_INSTALMENT_VERSION": "DOUBLE",
+      "NUM_INSTALMENT_NUMBER": "BIGINT",
+      "DAYS_INSTALMENT": "DOUBLE",
+      "DAYS_ENTRY_PAYMENT": "DOUBLE",
+      "AMT_INSTALMENT": "DOUBLE",
+      "AMT_PAYMENT": "DOUBLE"
+    },
+    "credit_card_balance.csv": {
+      "SK_ID_PREV": "BIGINT",
+      "SK_ID_CURR": "BIGINT",
+      "MONTHS_BALANCE": "BIGINT",
+      "AMT_BALANCE": "DOUBLE",
+      "AMT_CREDIT_LIMIT_ACTUAL": "BIGINT",
+      "AMT_DRAWINGS_ATM_CURRENT": "DOUBLE",
+      "AMT_DRAWINGS_CURRENT": "DOUBLE",
+      "AMT_DRAWINGS_OTHER_CURRENT": "DOUBLE",
+      "AMT_DRAWINGS_POS_CURRENT": "DOUBLE",
+      "AMT_INST_MIN_REGULARITY": "DOUBLE",
+      "AMT_PAYMENT_CURRENT": "DOUBLE",
+      "AMT_PAYMENT_TOTAL_CURRENT": "DOUBLE",
+      "AMT_RECEIVABLE_PRINCIPAL": "DOUBLE",
+      "AMT_RECIVABLE": "DOUBLE",
+      "AMT_TOTAL_RECEIVABLE": "DOUBLE",
+      "CNT_DRAWINGS_ATM_CURRENT": "DOUBLE",
+      "CNT_DRAWINGS_CURRENT": "BIGINT",
+      "CNT_DRAWINGS_OTHER_CURRENT": "DOUBLE",
+      "CNT_DRAWINGS_POS_CURRENT": "DOUBLE",
+      "CNT_INSTALMENT_MATURE_CUM": "DOUBLE",
+      "NAME_CONTRACT_STATUS": "VARCHAR",
+      "SK_DPD": "BIGINT",
+      "SK_DPD_DEF": "BIGINT"
+    }
+  }
+}

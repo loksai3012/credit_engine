@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: aurel-credit-risk
+Version: 0.1.0
+Summary: Explainable credit-risk and expected-loss decision support
+Requires-Python: >=3.11
+Requires-Dist: duckdb>=1.2
+Requires-Dist: fastapi>=0.115
+Requires-Dist: joblib>=1.4
+Requires-Dist: numpy>=2.0
+Requires-Dist: pandas>=2.2
+Requires-Dist: scikit-learn>=1.6
+Requires-Dist: uvicorn[standard]>=0.34
+Provides-Extra: test
+Requires-Dist: httpx>=0.28; extra == "test"
+Requires-Dist: pytest>=8.3; extra == "test"

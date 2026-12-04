@@ -1,0 +1,33 @@
+{
+  "name": "aurel-interfaces",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:innovative": "vite --mode innovative --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:classic": "vite --mode classic --host 127.0.0.1 --port 5174 --strictPort",
+    "build:innovative": "tsc --noEmit && vite build --mode innovative",
+    "build:classic": "tsc --noEmit && vite build --mode classic",
+    "test": "vitest",
+    "preview:innovative": "vite preview --host 127.0.0.1 --port 4173",
+    "preview:classic": "vite preview --host 127.0.0.1 --port 4174"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "@types/node": "^22.13.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^5.1.2"
+  }
+}

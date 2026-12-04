@@ -1,0 +1,8 @@
+{
+  "model_name": "full_history",
+  "model_version": "demo-0.1.0",
+  "training_mode": "synthetic demo only; never Home Credit performance",
+  "target": "synthetic demonstration label",
+  "feature_count": 41,
+  "trained_at_utc": "2026-12-04T03:53:24.149459+00:00"
+}

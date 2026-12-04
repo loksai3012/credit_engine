@@ -1,0 +1,11 @@
+duckdb>=1.2
+fastapi>=0.115
+joblib>=1.4
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.6
+uvicorn[standard]>=0.34
+
+[test]
+httpx>=0.28
+pytest>=8.3

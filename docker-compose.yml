@@ -1,0 +1,56 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      AUREL_MODE: ${AUREL_MODE:-demo}
+      AUREL_DATABASE_PATH: /app/data/aurel.sqlite3
+      AUREL_DUCKDB_THREADS: ${AUREL_DUCKDB_THREADS:-2}
+      AUREL_DUCKDB_MEMORY_LIMIT: ${AUREL_DUCKDB_MEMORY_LIMIT:-3GB}
+    command:
+      - sh
+      - -c
+      - 'if [ "$$AUREL_MODE" = demo ]; then python -m aurel.modeling.demo; fi; exec python -m uvicorn aurel.api:app --host 0.0.0.0 --port 8000'
+    ports:
+      - "8000:8000"
+    volumes:
+      - aurel-decisions:/app/data
+      - ./backend/artifacts:/app/backend/artifacts
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import json,urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready'))['status']=='ready'"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+  innovative:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    command: ["npm", "run", "dev:innovative", "--", "--host", "0.0.0.0"]
+    environment:
+      AUREL_API_PROXY: http://api:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      api:
+        condition: service_healthy
+  classic:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    command: ["npm", "run", "dev:classic", "--", "--host", "0.0.0.0"]
+    environment:
+      AUREL_API_PROXY: http://api:8000
+    ports:
+      - "5174:5174"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  aurel-decisions:
